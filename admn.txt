@@ -1,0 +1,49 @@
+sintgle pro view
+ <!-- <div class="col-12 col-lg-2 order-2 order-lg-1">
+                                        <ul>
+
+                                            <?php
+                                            $image_rs = Database::search("SELECT * FROM `product_img` WHERE `product_id`='" . $pid . "'");
+                                            $image_num = $image_rs->num_rows;
+                                            $img = array();
+
+                                            if ($image_num != 0) {
+                                                for ($x = 0; $x < $image_num; $x++) {
+                                                    $image_data = $image_rs->fetch_assoc();
+                                                    $img[$x] = $image_data["img_path"];
+                                            ?>
+                                                    <li class="d-flex flex-column justify-content-center align-items-center 
+                                border border-1 border-secondary mb-1">
+                                                        <img src="<?php echo $img[$x]; ?>" class="img-thumbnail mt-1 mb-1" id="productImg<?php echo $x; ?>" onclick="loadMainImg(<?php echo $x; ?>);" />
+                                                    </li>
+                                                <?php
+                                                }
+                                            } else {
+                                                ?>
+                                                <li class="d-flex flex-column justify-content-center align-items-center 
+                                border border-1 border-secondary mb-1">
+                                                    <img src="resource/empty.svg" class="img-thumbnail mt-1 mb-1" />
+                                                </li>
+                                                <li class="d-flex flex-column justify-content-center align-items-center 
+                                border border-1 border-secondary mb-1">
+                                                    <img src="resource/empty.svg" class="img-thumbnail mt-1 mb-1" />
+                                                </li>
+                                                <li class="d-flex flex-column justify-content-center align-items-center 
+                                border border-1 border-secondary mb-1">
+                                                    <img src="resource/empty.svg" class="img-thumbnail mt-1 mb-1" />
+                                                </li>
+                                            <?php
+                                            }
+                                            ?>
+
+
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-lg-4 order-2 order-lg-1 d-none d-lg-block">
+                                        <div class="row">
+                                            <div class="col-12 align-items-center border border-1 border-secondary">
+                                                <div class="mainImg" id="mainImg"></div>
+                                            </div>
+                                        </div>
+                                    </div> -->
